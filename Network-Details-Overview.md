@@ -16,6 +16,6 @@ The validators tab contains collated on-chain information about the validators a
 - **Own stake**
 - **Other stake**
 - **Commission**
-- **Risk Level** (See [Risk Score Logic](#Risk-Score-Logic) for details on how this is calculated)
+- **Risk Level** (See [Risk Score Logic](https://github.com/buidl-labs/YieldScan/wiki/Risk-Score-Logic) for details on how this is calculated)
 
 ![Network Details - Validators](https://i.imgur.com/55gI1tN.png)
