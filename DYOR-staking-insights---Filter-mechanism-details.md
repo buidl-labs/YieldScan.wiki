@@ -24,4 +24,4 @@ We've used on-chain information like own stake, other stake, number of nominatio
     
 The filter mechanism allows users to put a maximum cap on the risk level to filter validators according to their personal risk appetite.
     
-For more details on how risk score is calculated, see [Risk Score Logic](#Risk-Score-Logic).
+For more details on how risk score is calculated, see [Risk Score Logic](https://github.com/buidl-labs/YieldScan/wiki/Risk-Score-Logic).
